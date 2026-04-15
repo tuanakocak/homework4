@@ -1,0 +1,49 @@
+variable="İran'dan şartlı onay: Bunu yapmayan ülkeler Hürmüz'den geçebilir"
+v1="İran'dan şartlı onay: Bunu yapmayan ülkeler Hürmüz'den geçebilir "
+variable2=variable.split(' ')
+counter=0
+for word in variable2:
+    for char in word:
+        print(char)
+        counter+=1
+        print(counter)
+
+
+
+class calculator:
+    def __init__(self ,a, b):
+        self.num1=a
+        self.num2=b
+    def sum(self):
+        result= self.num1 + self.num2
+        print(result)
+    def multiply(self):
+        result= self.num1 * self.num2
+        print(result)
+
+class Me:
+
+    def __init__(self,name='',age=0,gender=''):
+        self.name=name
+        self.gender = gender
+        self.age=age
+        self.classroom=[]
+    def show_my_cv(self):
+        print('My name is {} and i am {} years old. ....{}'.format(self.name,self.age))
+    def add_student(self):
+        self.classroom.append(self.name)
+    def show_classroom(self):
+        for student in self.classroom:
+            print(student)
+
+B=Me(name= 'zeynep', age=18, gender="female")
+def calculate(variable):
+    counter2=0
+    for char in variable:
+        if char=='a':
+            print(char)
+            counter2+=1
+            print(counter2)
+        else:
+            pass
+calculate(v1)
